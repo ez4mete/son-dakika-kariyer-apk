@@ -1,0 +1,13 @@
+{
+  "name": "son-dakika-kariyer",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": {
+    "cap:android": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}
