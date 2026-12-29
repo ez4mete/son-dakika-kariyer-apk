@@ -1,0 +1,8 @@
+{
+  "appId": "com.mete.sondakikakariyer",
+  "appName": "Son Dakika Kariyer",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
